@@ -1,4 +1,4 @@
-# `<isi: nama UMKM>`: `<isi: judul singkat solusi, misalnya "Tiket Servis Digital">`
+# `Kopi keliling bersepeda`: `Starling">`
 
 > [!IMPORTANT]
 > **Isi saat kickoff, lalu jadikan commit pertama kamu.** Bagian yang wajib terisi di commit pertama: **1. Identitas**, **2. Kasus**, dan **3. Data lapangan** (kolom "Rencana" saja). Hapus setiap teks `<isi: ...>` seutuhnya (termasuk tanda `< >`), lalu tulis isianmu sendiri di tempatnya. Bagian lain diisi bertahap sesuai minggu di **Timeline**.
@@ -11,8 +11,8 @@ Repo ini harus **Public** dengan nama `ct-umkm-<NIM>`, supaya dosen bisa membuka
 
 | | |
 |---|---|
-| NIM | `<isi: NIM>` |
-| Nama panggilan (opsional) | `<isi: boleh dikosongkan>` |
+| NIM | `23220110002` |
+| Nama panggilan (opsional) | `Kevin Arya J. S.` |
 | Repo | `https://github.com/VinARTS/ct-umkm-23220110002` |
 
 ## 2. Kasus
@@ -21,12 +21,12 @@ Salin dari bank studi kasus, lalu tulis ulang masalahnya dengan kalimatmu sendir
 
 | | |
 |---|---|
-| Nomor kasus | `<isi: nomor>` |
-| Jenis UMKM | `<isi: jenis UMKM dari bank kasus>` |
-| Kelompok kasus | `<isi: misalnya Antrean & status order>` |
-| Masalah utama (bank kasus) | `<isi: salin persis>` |
-| Masalah utama (kalimatku) | `<isi: satu kalimat yang menyebut siapa yang rugi dan kapan masalah itu terjadi>` |
-| Tantangan Bonus | `<isi: salin dari bank kasus>` |
+| Nomor kasus | `93` |
+| Jenis UMKM | `Kopi keliling bersepeda` |
+| Kelompok kasus | `Kasir/POS` |
+| Masalah utama (bank kasus) | `Uang di tas dan sisa sachet tidak pernah cocok di akhir hari, penjual juga tidak tahu titik mangkal mana yang paling laku` |
+| Masalah utama (kalimatku) | `Sang Penjual merasa Rugi karena Hasil tidak sesuai dengan stok yang terpakai setiap hari dan tidak tahu di daerah mana yang banyak pembelinya` |
+| Tantangan Bonus | `Peta titik dan jam paling laku dari riwayat lokasi transaksi (digambar dengan SVG)` |
 
 ## 3. Data lapangan: rencana dan realisasi
 
